@@ -21,8 +21,6 @@
                 <ul>
                     <li><a href="introduce.php">Giới thiệu</a></li> 
                     <p>|</p>
-                    <li><a href="#contact">Liên hệ</a></li>
-                    <p>|</p>
                     <li><button onclick="location.href='login.php'">Đăng nhập</button></li>
                 </ul>
             </nav>
