@@ -23,6 +23,8 @@
                 <ul>
                     <li><button onclick="location.href='profile.php'"><?= $name ?></button></li> 
                     <p>|</p>
+                    <p>Liên hệ</p>
+                    <p>|</p>
                     <li><button onclick="location.href='logout.php'">Đăng xuất</button></li>
                 </ul>
             </nav>
