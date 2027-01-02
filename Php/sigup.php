@@ -55,7 +55,7 @@
             <a href="#">
                 <div class="logo">
                     <img src="../Images/favicon.svg" width="32" height="32" và alt="Sổ kho">
-                    <h1>Sổ kho</h1>
+                    <h1>Quản lí kho hàng</h1>
                 </div>
             </a>
             <nav>
