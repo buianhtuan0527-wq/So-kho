@@ -83,7 +83,7 @@
                         <input type="radio" name="sex" value="Nữ" id="female"> <label for="female">Nữ</label>
                     </fieldset>
 
-                    <label for="date">Ngày sinh</label> 
+                    <label for="date">Ngày thang nam sinh</label> 
                     <input type="date" name="dateOfBirth" id="date"> 
 
                     <label for="phonenumber">Số điện thoại</label> 
